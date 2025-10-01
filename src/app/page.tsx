@@ -1,4 +1,4 @@
-
+import Image from 'next/image'
 
 export default function Page() {
   return (
@@ -7,7 +7,7 @@ export default function Page() {
       {/* Home Section */}
       <section id="home" className="min-h-screen flex flex-col md:flex-row items-center gap-8">
         <Image
-          src="/home.jpg"
+          src="/kolaxo.jfif"
           alt="Perfume Display"
           width={500}
           height={300}
@@ -22,7 +22,7 @@ export default function Page() {
       {/* About Section */}
       <section id="about" className="min-h-screen flex flex-col md:flex-row-reverse items-center gap-8">
         <Image
-          src="/about.jpg"
+          src="/gold.jfif"
           alt="About Perfume"
           width={500}
           height={300}
@@ -37,7 +37,7 @@ export default function Page() {
       {/* Contact Section */}
       <section id="contact" className="min-h-screen flex flex-col md:flex-row items-center gap-8">
         <Image
-          src="/contact.jpg"
+          src="/forests.jfif"
           alt="Contact Us"
           width={500}
           height={300}
